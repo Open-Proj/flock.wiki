@@ -211,18 +211,18 @@ Represents an entry in the overall "finacial logbook" of a user
     - If value is negative then payee user owes receiver the value
 
 # Polls
-Polls present a set of options which users can vote for. Polls can be attached to squads or events
+Polls present a set of options which users can vote for. Polls can be attached to squads, events, or cars.
 
 ## Models
 ### Poll
 Represents a set of questions users can interact with.
 
 - `owner_type`: `string`
-    - Either `squad` or `event` depending on if an event or squad owns the poll. 
-    - The term "owns" is used to signify that the poll is displayed as part of a squad or as part of an event. The `creator_id` 
+    - Either `squad`, `event`, or `car` depending on if an squad, event or car that owns the poll. 
+    - The term "owns" is used to signify that the poll is displayed as part of a squad, event, or car ride. The `creator_id` 
       field below specifies the user who created the poll.
 - `owner_id`: `int`
-    - Id of either squad or event depending on `owner_type`'s value.
+    - Id of either squad, event or car depending on `owner_type`'s value.
 - `creator_id`: `int`
     - Id of user who created poll
     
