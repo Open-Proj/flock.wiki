@@ -5,7 +5,7 @@ The core functionality of Squad Up is events, there are several aspects of event
 - [Planning](#planning)
 
 # Planning
-To facilitated planning events Squad Up carries out this process:
+To facilitated event planning Squad Up carries out a process with the following steps:
 
 - Data Sourcing
     - Process of gathering data to create multiple options for when and where event will take place
