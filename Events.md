@@ -1,7 +1,7 @@
 # Events
 The core functionality of Squad Up is events, there are several aspects of events:
 
-- [Model](/models/Event.md)
+- [Model](models/Event.md)
 - [Planning](#Planning)
 
 # Planning
