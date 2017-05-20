@@ -1,4 +1,4 @@
 - [[Home]]
 - [[Models]]
 - [[Technical]]
-- [[Event]]
+- [[Events]]
