@@ -25,7 +25,7 @@ General event information
     - The id of the final decided on event proposal or `-1` if undecided.
 - `type`: `string`
     - Describes what general type of event it is.
-    - See [[Events Planning|Events#Planning]] for types
+    - See [[Events Planning|Events#planning]] for types
 - `meta_option`: `string`
     - Depending on type this value is unmarshalled differently
         
