@@ -4,6 +4,8 @@ The Resource System handles Resource schema definition and data transfer.
 # Table Of Contents
 - [Functional Requirements](#functional-requirements)
 - [Design Overview](#design-overview)
+- [Design Specifications](#design-specifications)
+    - [Resource](#resource)
 
 # Functional Requirements
 This section defines the functional requirements of the Resource System.
@@ -74,3 +76,54 @@ Organized from the top down:
         - Contains embedded Resource Access Control for access control
         - Implements Hasher interface for Caching System
     - PostgreSQL database
+
+# Design Specifications
+This section provides a very detailed overview of each sub-component which makes up the Resource System. Sub-components 
+are listed from the bottom up.
+
+## Resource
+Server object which represents a specific Resource. Both defines Resource schema and provides methods for storing and 
+updating a Resource.
+
+### Resource Schema Definition
+A Resource will be represented by a `struct` in the Go programming language. The fields defined in this struct will 
+define the Resource's Schema.
+
+A Resource Schema records 3 important things about a Resource:
+
+- Field names
+    - Names of properties which will be used to store data
+    - Defined by field name as defined in struct
+- Field types
+    - Type of data stored in field
+    - Defined by field type as defined in struct
+- RDF Mapping
+    - Which common RDF Mapping this field represents
+    - Defined by `rdf` struct field tag
+
+RDF Mapping is defined by the `rdf` struct field tag. Each field is required to have an `rdf` tag. The value of this tag 
+must be the URI of a valid RDF type. 
+
+### `Resource` Interface
+Base interface which provides full Resource functionality. Includes the following embedded structs in order to provide 
+functionality: 
+
+- `ResourceProvider`
+- `ResourceAccessController`
+- `JSONLDContext`
+- `SemanticVersion`
+
+### `ResourceProvider` Interface
+New `Resource` structs should include an embedded `ResourceProvider` interface. This will provide the Resource struct with 
+a variety of Resource manipulation methods.
+
+The `ResourceProvider` Interface is defined as follows:
+
+- `Resource Create(Resource resource)`
+    - Creates provided Resource
+    - Checks with Resource Access Controller to ensure user has permission to create Resource
+    - Uses GORM Model for database insertion
+    - Uses Resource Change Notifier to inform subscribed clients of new Resource
+- `Resource Get(Resource resource)`
+    - Gets Resource which matches fields of provided Resource
+    - Checks 
