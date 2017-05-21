@@ -5,10 +5,10 @@ Squad Up is completely Open Source and is [licensed under the MIT License](https
 We encourage you to get involved in the Squad Up project.
 
 # Getting Started
-Squad Up is still a software project, so it needs to be managed in some way. We use the Github Issues, Project, 
-Milestone, and Pull Request features to organize development.
+Squad Up is still a software project, so it needs to be managed in some way. We use the Github Issues, Projects, 
+Milestones, and Pull Requests features to organize development.
 
-If you are not familiar wth the basics of these Github Features we recommend you check out these basic guides:
+If you are not familiar with the basics of these Github features we recommend you check out these basic guides:
 
 - [Github Issues Guide](https://guides.github.com/features/issues/)
 - [Github Projects Overview](https://help.github.com/articles/about-project-boards/)
@@ -19,9 +19,10 @@ If you are not familiar wth the basics of these Github Features we recommend you
 ## Getting on The Workboard
 The first thing you need to do is get on ["The Workboard"](https://github.com/Noah-Huppert/squad-up/projects/5). 
 
-The Workboard is a view of project developers and the tasks assigned to them. To contribute work, no matter how small, 
-you must be put on this board by one of the project managers. This helps us get an overview on the project and all the 
-current moving pieces.
+The Workboard is a view of project developers and the tasks assigned to them. 
+
+To contribute work, no matter how small, you must be put on this board by one of the project managers. This helps us get 
+an overview on the project and all the current moving pieces.
 
 We will take any help we can get, contact [@Noah-Huppert](https://github.com/Noah-Huppert) or [@Rooday](https://github.com/Rooday) 
 to be put on The Workboard (Yes it's that easy :grin:).

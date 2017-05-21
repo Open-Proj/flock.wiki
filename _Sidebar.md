@@ -4,3 +4,5 @@
     - [[Technical Specification|TechnicalSpecification]]
     - [[Data Models|Models]]
     - [[Squad Events|Events]]
+- Guides
+    - [[Development Guide|DevelopmentGuide]]
