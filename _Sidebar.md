@@ -1,4 +1,6 @@
 - [[Home]]
-- [[Models]]
-- [[Technical]]
-- [[Events]]
+- [[Contributing]
+- Technical
+    - [[Technical Specification|TechnicalSpecification]]]
+    - [[Data Models]]
+    - [[Squad Events]]
