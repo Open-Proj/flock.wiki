@@ -104,14 +104,17 @@ A Resource Schema records 3 important things about a Resource:
 RDF Mapping is defined by the `rdf` struct field tag. Each field is required to have an `rdf` tag. The value of this tag 
 must be the URI of a valid RDF type. 
 
-### `Resource` Interface
-Base interface which provides full Resource functionality. Includes the following embedded structs in order to provide 
+### `Resource` Struct
+Base struct which provides full Resource functionality. Includes the following embedded structs in order to provide 
 functionality: 
 
 - `ResourceProvider`
 - `ResourceAccessController`
 - `JSONLDContext`
 - `SemanticVersion`
+
+TODO: Work out design specifics with this item, some of the embedded structs above are the same for every Resource while 
+some are completely custom for each Resource.
 
 ### `ResourceProvider` Interface
 New `Resource` structs should include an embedded `ResourceProvider` interface. This will provide the Resource struct with 
