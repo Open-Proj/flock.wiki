@@ -2,5 +2,5 @@
 - [[Contributing]]
 - Technical
     - [[Technical Specification|TechnicalSpecification]]
-    - [[Data Models]]
-    - [[Squad Events]]
+    - [[Data Models|Models]]
+    - [[Squad Events|Events]]
