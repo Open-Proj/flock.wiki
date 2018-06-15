@@ -9,9 +9,13 @@
     - Information
         - Name
         - Lat, Long
-    - Capabilities (ex., pool, movies, food)
+        - Capabilities (ex., pool, movies, food)
 - Car
-    - 
+    - Information
+        - Name
+        - Owner
+        - Spots
+    - Broadcast location
 - Squad
     - Customization
         - Name
@@ -25,5 +29,7 @@
         - Scheduling help
             - Ask users for free days and times
         - Rides
-            -
-           
+            - Users can offer rides
+            - Users can request / accept rides
+            - Show passengers when car is arriving
+            - Plot optimal route for driver to pickup passengers 
