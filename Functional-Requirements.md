@@ -1,0 +1,29 @@
+# Functional Requirements
+- User
+    - Profile
+        - Name
+        - Email
+        - Location
+    - Login
+- Location
+    - Information
+        - Name
+        - Lat, Long
+    - Capabilities (ex., pool, movies, food)
+- Car
+    - 
+- Squad
+    - Customization
+        - Name
+        - Description
+    - User membership
+    - Squad events
+        - Title
+        - Description
+        - Location
+        - RSVP
+        - Scheduling help
+            - Ask users for free days and times
+        - Rides
+            -
+           
