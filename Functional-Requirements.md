@@ -31,7 +31,9 @@ Specification of what actions Flock will provide.
   - Squad events
     - Get & update information about event
     - Help schedule an event
-      - Poll users about what times they are available
+      - Time
+        - Poll users about what times they are available
+        - Compare poll results to determine a time everyone is available
       - Location
         - Poll users about what they would like to do
         - Match poll results with known locations and their capabilities
