@@ -1,5 +1,7 @@
 - [[Home]]
 - [[Contributing]]
+- Specifications
+    - [[Functional Requirements]]
 - Technical
     - [[Technical Specification|TechnicalSpecification]]
     - [[Data Models|Models]]
