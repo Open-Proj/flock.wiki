@@ -13,15 +13,14 @@ Creates a new user.
 
 Request:
 
-  - User model data fields, except :
-    - `password_hash`, created from plaintext password
-    - `email_verfied`, starts as `false`
-  - `plaintext_password` (`string`)
+- User model data fields, except:
+  - `email_verfied`, starts as `false`
+- `plaintext_password` (`string`)
 
-Response: New user model
+Response: New User model
 
 ## Get
-Retrieves a user.
+Retrieves a user.  
 
 Request:
 
@@ -30,4 +29,17 @@ Request:
 
 Response:
 
-- 
+- `users` (`[]User`): List of users who match search criteria
+
+## Update
+Updates a user's information.  
+
+Request:  
+
+Only the fields which one wants to update should be provided.  
+
+- Any of the User model data fields, except:
+  - `emailed_verified`
+- `plaintext_password` (`string`)
+
+Response: Updated User model

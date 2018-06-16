@@ -1,4 +1,12 @@
 - [[Home]]
 - [[Contributing]]
 - Specifications
-    - [[Functional Requirements]]
+  - [[Functional Requirements]]
+- Models
+  - [[User Model]]
+  - [[Location Model]]
+  - [[Squad Model]]
+  - [[Event Model]]
+  - [[Car Model]]
+- Services
+  - [[User Service]]
