@@ -2,9 +2,3 @@
 - [[Contributing]]
 - Specifications
     - [[Functional Requirements]]
-- Technical
-    - [[Technical Specification|TechnicalSpecification]]
-    - [[Data Models|Models]]
-    - [[Squad Events|Events]]
-- Guides
-    - [[Development Guide|DevelopmentGuide]]

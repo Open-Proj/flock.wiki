@@ -8,7 +8,8 @@ Specification of what actions Flock will provide.
 # Requirements Overview
 - [User](#user-requirements)
   - Profile
-    - [Get & update profile information](#user-profile)
+    - Create user
+    - Get & update profile information
   - Login
     - Provide credentials to verify identity
     - Reset credentials via email
@@ -50,11 +51,4 @@ Specification of what actions Flock will provide.
     - Allow members to discuss an event
 
 # User Requirements
-## User Profile
-> Get & update profile information
-
-Profile information:
-
-- First name
-- Last name
-- Email
+Fulfilled by [[User Service]]
