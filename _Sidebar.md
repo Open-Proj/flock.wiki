@@ -4,9 +4,19 @@
   - [[Functional Requirements]]
 - Models
   - [[User Model]]
-  - [[Location Model]]
-  - [[Squad Model]]
-  - [[Event Model]]
-  - [[Car Model]]
+  - Location
+    - [[Location Model]]
+    - [[Location Owner Model]]
+  - Squad
+    - [[Squad Model]]
+    - [[Squad Membership Model]]
+  - Event
+    - [[Event Model]]
+    - [[Event RSVP]]
+  - Car
+    - [[Car Model]]
+    - [[Ride Request Model]]
+    - [[Car Location Model]]
+  - [[Image Model]]
 - Services
   - [[User Service]]
