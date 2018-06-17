@@ -12,7 +12,7 @@
     - [[Squad Membership Model]]
   - Event
     - [[Event Model]]
-    - [[Event RSVP]]
+    - [[Event RSVP Model]]
   - Car
     - [[Car Model]]
     - [[Ride Request Model]]
