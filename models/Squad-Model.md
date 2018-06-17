@@ -2,4 +2,6 @@
 ## Model
 
 - `name` (`string`)
-- `logo_url` (`string`)
+- `description` (`string`)
+- `image_id` (`int`)
+  - Nullable

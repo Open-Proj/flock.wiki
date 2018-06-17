@@ -8,6 +8,7 @@
     verification system
   - Starts as `false`
 - `email_verified` (`bool`)
-- `profile_picture_url` (`string`)
+- `image_id` (`int`)
+  - Nullable
 - `password_hash` (`string`)
   - Private, never exposed via the API

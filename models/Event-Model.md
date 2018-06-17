@@ -5,4 +5,5 @@
 - `name` (`string`)
 - `description` (`string`)
 - `organizer_id` (`int`)
-- `logo_image_id` (`int`)
+- `image_id` (`int`)
+  - Nullable

@@ -6,3 +6,5 @@
 - `make` (`string`)
 - `model` (`string`)
 - `color` (`string`)
+- `image_id` (`int`)
+  - Nullable
