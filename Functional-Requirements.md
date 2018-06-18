@@ -48,8 +48,9 @@ Specification of what actions Flock will provide.
 Fulfilled by [[User Service]].  
 
 - Profile
-  - Create user [[User Service#create]]
-  - Get & update profile information
+  - Create user: [[User Service#create]]
+  - Get & update profile information: [[User Service#get]], [[User Service#update]]
 - Login
-  - Provide credentials to verify identity
-  - Reset credentials via email
+  - Provide credentials to verify identity: [[User Service#auth]]
+  - Reset credentials via email: [[User Service#emailpasswordresetcode]], 
+    [[User Service#resetpassword]]

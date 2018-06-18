@@ -3,7 +3,9 @@
 - Specifications
   - [[Functional Requirements]]
 - Models
-  - [[User Model]]
+  - User
+    - [[User Model]]
+    - [[Password Reset Code Model]]
   - Location
     - [[Location Model]]
     - [[Location Owner Model]]

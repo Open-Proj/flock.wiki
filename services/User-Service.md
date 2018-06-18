@@ -6,6 +6,9 @@ Actions on [[User Model]] data.
   - [Create](#create)
   - [Get](#get)
   - [Update](#update)
+  - [Auth](#auth)
+  - [EmailPasswordResetCode](#emailpasswordresetcode)
+  - [ResetPassword](#resetpassword)
 
 # Actions
 ## Create
@@ -32,12 +35,43 @@ Response:
 ## Update
 Updates a user's information.  
 
-Request:  
-
-Only the fields which one wants to update should be provided.  
-
-- Any of the User Model data fields, except:
-  - `emailed_verified`
-- `plaintext_password` (`string`)
+Request: User model fields which should be updated
 
 Response: Updated User model
+
+## Auth
+Authenticates a user via their password and returns an authentication token.  
+
+Request:  
+
+- `email` (`string`)
+- `plaintext_password` (`string`)
+
+Response:
+
+- `token` (`string`)
+  - JWT token used to authenticate with the API
+
+## EmailPasswordResetCode
+Emails a password reset link with a secure code to a user's email.  
+This secure code will only work once.  
+Request will fail if the user's email has not been verified.
+
+Request:  
+
+- `email` (`string`)
+
+Response: None
+
+## ResetPassword
+Resets a user's password.
+
+Request:
+
+- `email` (`string`)
+- `password_reset_code` (`string`)
+  - One time use code which was emailed to user. Used to ensure that the 
+    person making the request owns the email tied to an account.
+- `plaintext_password` (`string`)
+
+Response: None
