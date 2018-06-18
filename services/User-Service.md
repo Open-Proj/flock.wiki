@@ -4,6 +4,8 @@ Actions for [[User Model]] data.
 # Table Of Contents
 - [Actions](#actions)
   - [Create](#create)
+  - [SendVerificationEmail](#sendverificationemail)
+  - [VerifyEmail](#verifyemail)
   - [Get](#get)
   - [Search](#search)
   - [Update](#update)
@@ -21,12 +23,33 @@ Request:
 
 Response: New User model
 
+# SendVerificationEmail
+Sends an email verification message to a user's email.  
+
+This email will contain a link with a one time use User Email Verification Code. 
+
+Request:
+
+- `user_id` (`int`)
+
+Response: None
+
+# VerifyEmail
+Accepts a User Email Verification Code and marks a user's email as verified.
+
+Request:
+
+- `user_id` (`int`)
+- `verification_code` (`string`)
+
+Response: None
+
 ## Get
 Retrieves a user.  
 
 Request:
 
-- `id` (`int`)
+- `user_id` (`int`)
 
 Response: Requested User model
 
@@ -46,7 +69,7 @@ Response:
 Updates a user's information.  
 
 Request:
-  - `id` (`int`)
+  - `user_id` (`int`)
   - User model fields which should be updated
 
 Response: Updated User model
@@ -80,7 +103,7 @@ Resets a user's password.
 
 Request:
 
-- `email` (`string`)
+- `user_id` (`int`)
 - `password_reset_code` (`string`)
   - One time use code which was emailed to user. Used to ensure that the 
     person making the request owns the email tied to an account.
