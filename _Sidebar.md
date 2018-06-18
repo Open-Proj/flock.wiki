@@ -14,7 +14,6 @@
   - [[Location Model]]
   - [[Location Feature Model]]
   - [[Location Feature Assignment Model]]
-  - [[Location Owner Model]]
 - Squad
   - [[Squad Model]]
   - [[Squad Membership Model]]
