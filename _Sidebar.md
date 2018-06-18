@@ -4,6 +4,7 @@
 
 ## Specifications
 - [[Functional Requirements]]
+- [[Permissions Spec]]
 
 ## Models
 - User
