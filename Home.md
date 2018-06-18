@@ -1,5 +1,5 @@
 # Overview
-Squad Up is a application which aims to take care of all the little annoying parts of 
+Flock is an application which aims to take care of all the little annoying parts of 
 planning an event with friends.
 
 # Technical Goals
@@ -9,6 +9,3 @@ good or better than most native apps.
 
 # How To Get Involved
 To get involved check out the [[Contributing]] docs. 
-
-These talk about the entire process starting at how to get assigned work and ending at how to get your feature merged 
-into the production codebase.
