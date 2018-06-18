@@ -1,7 +1,7 @@
 # Car
 ## Data
 
-- `user_id` (`int`)
+- `owner_id` (`int`)
 - `seats` (`int`)
 - `make` (`string`)
 - `model` (`string`)
