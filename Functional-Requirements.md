@@ -14,47 +14,84 @@ Specification of what actions Flock will provide.
 Fulfilled by the [[User Service]].  
 
 - Profile
-  - Create user: [[User Service#create]]
-  - Get & update profile information: [[User Service#get]], [[User Service#update]]
+  - Anyone
+    - Create user: [[User Service#create]]
+    - Get profile information: [[User Service#get]]
+  - User themselves
+    - Update profile information: [[User Service#update]]
+    - Delete user
 - Login
-  - Provide credentials to verify identity: [[User Service#auth]]
-  - Reset credentials via email: [[User Service#emailpasswordresetcode]], 
-    [[User Service#resetpassword]]
+  - Anyone
+    - Provide credentials to verify identity: [[User Service#auth]]
+    - Reset credentials via email: [[User Service#emailpasswordresetcode]], 
+      [[User Service#resetpassword]]
+- Privileges
+  - Internal use
+    - Get user privileges
+  - Admins
+    - Update & delete user privileges
 
 # Location Requirements
 Fulfilled by the [[Location Service]].  
 
 - Identify information
-  - Create location: [[Location Service#create]]
-  - Get & update location information [[Location Service#get]],
-    [[Location service#update]]
+  - Anyone
+    - Create location: [[Location Service#create]]
+    - Get location information [[Location Service#get]]
+  - Location owners
+    - Update location information [[Location service#update]]
+    - Delete location
 - Features
-  - Get & update information about what is at location (ex., pool, movies,
-    food, house)
-- Owner
-  - Get & update optional owners user of location
+  - Anyone
+    - Get location feature
+  - Admins
+    - Allow privileged users to create & update location features
+  - Location owners
+    - Assign location features
+    - Un-assign location features
 
 # Car Requirements
 Fulfilled by the [[Car Service]].  
 
 - Information
-  - Get & update information about car
-- Owner
-  - Get & update owner of car
+  - Anyone
+    - Create car
+    - Get information about car
+  - Car owners
+    - Delete car
 
 # Squad Requirements
 Fulfilled by the [[Squad Service]].  
 
-- Customization
-  - Get & update custom information about squad
-- Get & update members of squad
+- Information
+  - Anyone
+    - Create squad
+    - Get custom information about squad
+  - Squad admins
+    - Update custom information about squad
+  - Squad owner
+    - Delete squad
+- Membership
+  - Anyone
+    - Get members of squad
+  - Admins
+    - Update members of squad
 - Posts
-  - Create a post for a squad
-  - Get & update information about post
-  - Post text responses to post
+  - Squad members
+    - Create a post for a squad
+    - Get information about post
+  - Post owners & squad admins
+    - Delete post
+    - Update information about post
+  - Squad members
+    - Post text responses to post
 - Events
-  - Create an event for a squad
-  - Get & update information about event
+  - Squad members
+    - Create an event for a squad
+    - Get information about event
+  - Event owners & squad admins
+    - Delete event
+    - Update information about event
   - Help schedule an event
     - Time
       - Poll users about what times they are available
@@ -71,6 +108,7 @@ Fulfilled by the [[Squad Service]].
       - Plot optimal route for driver to pickup passengers and arrive at event location
       - Publish car location to passengers
       - Notify passengers when they are about to be picked up
-  - Allow members to RSVP to events
-  - Allow members to discuss an event
+  - Squad members
+    - Allow members to RSVP to events
+    - Allow members to discuss an event
 
