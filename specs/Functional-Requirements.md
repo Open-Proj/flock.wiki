@@ -10,6 +10,8 @@ Specification of what actions Flock will provide.
 - [Car](#car-requirements)
 - [Squad](#squad-requirements)
 
+TODO: Move permission information from specs to services
+
 # User Requirements
 Fulfilled by the [[User Service]].  
 
