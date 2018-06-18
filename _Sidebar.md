@@ -10,7 +10,8 @@
 ## Models
 - User
   - [[User Model]]
-  - [[Password Reset Code Model]]
+  - [[User Email Verification Code Model]]
+  - [[User Password Reset Code Model]]
 - Location
   - [[Location Model]]
   - [[Location Feature Model]]
