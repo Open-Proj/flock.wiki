@@ -20,6 +20,7 @@ Fulfilled by the [[User Service]].
     - Create user: [[User Service#create]]
     - Get profile information: [[User Service#get]]
   - User themselves
+    - Verify user owns provided email
     - Update profile information: [[User Service#update]]
     - Delete user
 - Login
