@@ -9,5 +9,6 @@ Flock uses role based authentication control.
 
 [Casbin](http://casbin.org/) will be used to perform this task.  
 
-Roles contain a group of policies. When assigned a role has a subject. The 
-policies that make up a role apply to the role's subject.
+Roles contain a group of policies. Policies allow or deny specific actions. 
+When assigned a role has a subject. The policies that make up a role apply to 
+a role's subject.
