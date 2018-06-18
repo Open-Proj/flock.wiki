@@ -5,6 +5,7 @@ Actions for [[User Model]] data.
 - [Actions](#actions)
   - [Create](#create)
   - [Get](#get)
+  - [Search](#search)
   - [Update](#update)
   - [Auth](#auth)
   - [EmailPasswordResetCode](#emailpasswordresetcode)
@@ -25,6 +26,15 @@ Retrieves a user.
 
 Request:
 
+- `id` (`int`)
+
+Response: Requested User model
+
+## Search
+Searches for a user.  
+
+Request:
+
 - `first_name` (`string`)
 - `last_name` (`string`)
 
@@ -35,7 +45,9 @@ Response:
 ## Update
 Updates a user's information.  
 
-Request: User model fields which should be updated
+Request:
+  - `id` (`int`)
+  - User model fields which should be updated
 
 Response: Updated User model
 

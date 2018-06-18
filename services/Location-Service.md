@@ -9,8 +9,27 @@ Actions for [[Location Model]].
 
 # Actions
 ## Create
-Creates a location.
+Creates a location.  
 
 Request: Location model fields
 
 Response: Created Location model
+
+## Get
+Retrieves a location.  
+
+Request:
+
+- `id` (`int`)
+
+Response: Requested Location model
+
+## Update
+Sets a location model's fields.  
+
+Request:
+
+- `id` (`int`)
+- Location model fields to be updated
+
+Response: Updated Location model

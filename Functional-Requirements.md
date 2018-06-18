@@ -26,9 +26,11 @@ Fulfilled by the [[Location Service]].
 
 - Identify information
   - Create location: [[Location Service#create]]
-  - Get & update location information
-- Capabilities
-  - Get & update information about what is at location (ex., pool, movies, food, house)
+  - Get & update location information [[Location Service#get]],
+    [[Location service#update]]
+- Features
+  - Get & update information about what is at location (ex., pool, movies,
+    food, house)
 - Owner
   - Get & update optional owners user of location
 

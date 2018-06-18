@@ -8,6 +8,8 @@
     - [[Password Reset Code Model]]
   - Location
     - [[Location Model]]
+    - [[Location Feature Model]]
+    - [[Location Feature Assignment Model]]
     - [[Location Owner Model]]
   - Squad
     - [[Squad Model]]
