@@ -1,5 +1,5 @@
 # User Service
-Actions on [[User Model]] data.
+Actions for [[User Model]] data.
 
 # Table Of Contents
 - [Actions](#actions)

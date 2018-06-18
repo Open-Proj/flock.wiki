@@ -25,6 +25,7 @@ Fulfilled by the [[User Service]].
 Fulfilled by the [[Location Service]].  
 
 - Identify information
+  - Create location: [[Location Service#create]]
   - Get & update location information
 - Capabilities
   - Get & update information about what is at location (ex., pool, movies, food, house)
