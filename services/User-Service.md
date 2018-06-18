@@ -68,6 +68,8 @@ Response:
 ## Update
 Updates a user's information.  
 
+If the user's email field is updated their email verified field will be set to false again.
+
 Request:
   - `user_id` (`int`)
   - User model fields which should be updated
