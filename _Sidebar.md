@@ -2,9 +2,10 @@
 
 ## [[Contributing]]
 
-## Specifications
+## Design
 - [[Functional Requirements]]
-- [[Permissions Spec]]
+- Specifications
+  - [[Permissions Spec]]
 
 ## Models
 - User
