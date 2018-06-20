@@ -23,7 +23,7 @@ Next issues are created describing the work that must be completed to implement 
 
 Then these issues are planned into a weekly sprint and assigned to developers.  
 
-As the work for each of these issues is completed pull requests are opened.  
+As the work for each of these issues is completed pull requests are opened. Code from this pull request is deployed to a staging environment.
 
 These pull requests are reviewed and merged into master.  
 
