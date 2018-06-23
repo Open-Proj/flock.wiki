@@ -16,23 +16,23 @@ TODO: Move permission information from specs to services
 Fulfilled by the [[User Service]].  
 
 - Profile
-  - Anyone
-    - Create user: [[User Service#create]]
-    - Get profile information: [[User Service#get]]
-  - User themselves
-    - Verify user owns provided email
-    - Update profile information: [[User Service#update]]
-    - Delete user
+  - Create user: [[User Service#create]]
+  - Get profile information: [[User Service#get]]
+  - Search for users: [[User Service#search]]
+  - Verify user owns provided email: [[User Service#sendverificationemail]],
+    [[User Service#verifyemail]]
+  - Update profile information: [[User Service#update]]
+  - Delete user: [[User Service#delete]]
 - Login
-  - Anyone
-    - Provide credentials to verify identity: [[User Service#auth]]
-    - Reset credentials via email: [[User Service#emailpasswordresetcode]], 
-      [[User Service#resetpassword]]
+  - Provide credentials to verify identity: [[User Service#auth]]
+  - Reset credentials via email: [[User Service#emailpasswordresetcode]], 
+    [[User Service#resetpassword]]
 - Privileges
   - Internal use
     - Get user privileges
   - Admins
-    - Update & delete user privileges
+    - Update user privileges
+    - Delete user privileges
 
 # Location Requirements
 Fulfilled by the [[Location Service]].  

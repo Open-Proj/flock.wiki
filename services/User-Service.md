@@ -12,10 +12,13 @@ Actions for [[User Model]] data.
   - [Auth](#auth)
   - [EmailPasswordResetCode](#emailpasswordresetcode)
   - [ResetPassword](#resetpassword)
+  - [Delete](#delete)
 
 # Actions
 ## Create
 Creates a new user.  
+
+Permissions: Anyone  
 
 Request:
 
@@ -26,7 +29,9 @@ Response: New User model
 # SendVerificationEmail
 Sends an email verification message to a user's email.  
 
-This email will contain a link with a one time use User Email Verification Code. 
+This email will contain a link with a one time use User Email Verification Code.  
+
+Permissions: Self  
 
 Request:
 
@@ -35,7 +40,9 @@ Request:
 Response: None
 
 # VerifyEmail
-Accepts a User Email Verification Code and marks a user's email as verified.
+Accepts a User Email Verification Code and marks a user's email as verified.  
+
+Permissions: Self  
 
 Request:
 
@@ -47,6 +54,8 @@ Response: None
 ## Get
 Retrieves a user.  
 
+Permissions: Anyone  
+
 Request:
 
 - `user_id` (`int`)
@@ -55,6 +64,8 @@ Response: Requested User model
 
 ## Search
 Searches for a user.  
+
+Permissions: Anyone  
 
 Request:
 
@@ -68,7 +79,10 @@ Response:
 ## Update
 Updates a user's information.  
 
-If the user's email field is updated their email verified field will be set to false again.
+If the user's email field is updated their email verified field will be set 
+to false again.  
+
+Permissions: Self  
 
 Request:
   - `user_id` (`int`)
@@ -78,6 +92,8 @@ Response: Updated User model
 
 ## Auth
 Authenticates a user via their password and returns an authentication token.  
+
+Permissions: Anyone  
 
 Request:  
 
@@ -92,7 +108,10 @@ Response:
 ## EmailPasswordResetCode
 Emails a password reset link with a secure code to a user's email.  
 This secure code will only work once.  
-Request will fail if the user's email has not been verified.
+
+Request will fail if the user's email has not been verified.  
+
+Permissions: Anyone  
 
 Request:  
 
@@ -101,7 +120,9 @@ Request:
 Response: None
 
 ## ResetPassword
-Resets a user's password.
+Resets a user's password.  
+
+Permissions: Anyone  
 
 Request:
 
@@ -110,5 +131,16 @@ Request:
   - One time use code which was emailed to user. Used to ensure that the 
     person making the request owns the email tied to an account.
 - `plaintext_password` (`string`)
+
+Response: None
+
+## Delete
+Deletes a user.  
+
+Permissions: Self  
+
+Request:
+
+- `user_id` (`int`)
 
 Response: None
