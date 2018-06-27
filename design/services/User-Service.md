@@ -18,7 +18,7 @@ Actions for [[User Model]] data.
 ## Create
 Creates a new user.  
 
-Permissions: Anyone  
+Permissions: [[User Permissions#anyone]]  
 
 Request:
 
