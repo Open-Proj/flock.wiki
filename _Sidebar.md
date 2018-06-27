@@ -1,8 +1,8 @@
+# General
 ## [[Home]]
-
 ## [[Contributing]]
 
-## Design
+# Design
 - [[Functional Requirements]]
 - Specifications
   - [[Permissions Spec]]
@@ -30,6 +30,10 @@
 
 ## Services
 - [[User Service]]
+- [[Location Service]]
+
+## Permission Definitions
+- [[User Permissions]]
 
 ## Deployment
 - [[Deployment Overview]]
