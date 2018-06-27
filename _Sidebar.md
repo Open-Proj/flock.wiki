@@ -1,13 +1,13 @@
 # General
-## [[Home]]
-## [[Contributing]]
+### [[Home]]
+### [[Contributing]]
 
 # Design
 - [[Functional Requirements]]
 - Specifications
   - [[Permissions Spec]]
 
-## Models
+### Models
 - User
   - [[User Model]]
   - [[User Email Verification Code Model]]
@@ -28,12 +28,12 @@
   - [[Car Location Model]]
 - [[Image Model]]
 
-## Services
+### Services
 - [[User Service]]
 - [[Location Service]]
 
-## Permission Definitions
+### Permission Definitions
 - [[User Permissions]]
 
-## Deployment
+### Deployment
 - [[Deployment Overview]]
