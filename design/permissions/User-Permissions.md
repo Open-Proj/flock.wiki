@@ -8,6 +8,8 @@ Permissions related to the [[User Model]] and [[User Service]].
 
 # Policies
 ## Anyone
+Any authenticated user.  
+
 Actions: `User:*`  
 
 Conditions: None
