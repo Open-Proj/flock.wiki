@@ -10,6 +10,6 @@ Permissions related to the [[User Model]] and [[User Service]].
 ## Anyone
 Any authenticated user.  
 
-Actions: `User:*`  
-
 Conditions: None
+
+

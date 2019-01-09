@@ -14,6 +14,9 @@ Flock uses role based authentication control.
 There are several elements which enable this functionality as described in 
 the [Elements section](#elements).  
 
+Details about how permissions are checked are detailed in the 
+[Enforcement](#enforcement) section.  
+
 Definitions of elements which provide permission functionality specific to 
 Flock are located in the `Permission Definitions` section in the sidebar.
 
@@ -36,3 +39,6 @@ Ex: `User:Get`
 
 ## Condition
 Conditions determine which policies apply to users.  
+
+# Enforcement
+

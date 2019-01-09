@@ -33,6 +33,7 @@
 - [[Location Service]]
 
 ### Permission Definitions
+- [[Common Permission Conditions]]
 - [[User Permissions]]
 
 ### Deployment
